@@ -49,6 +49,7 @@ Here is where things can scalate into long strings...
 
 # Examples
 (in progress..)
-From SOLEIL synchrotron: 020_Mouse89883_5823_PBS_27keV_9000proj_ring_z0_x0, 
+From SOLEIL synchrotron: 020_Mouse89883_5823_PBS_27keV_9000proj_ring_z0_x0
+
 From Japan synchrotron: JP21-invivo-1scan-phase3-postinjection-brain-40min
 
