@@ -37,10 +37,10 @@ Revise: Key1-val1_key2-val2 Specify key abbreviations and value types (string, n
 ### Modality specific
 Here we need a summary of the main imaging *modalities* and the different *data types* they generate 
 
-#### SRµCT
-#### Speciment status [REQUIRED]
+#### Synchrotron: SRµCT
+##### Speciment status [REQUIRED]
 - ``<status>`` Vivo | dead | Dying 
-#### Acquisition parameters[REQUIRED] 
+##### Acquisition parameters[REQUIRED] 
 Here is where things can scalate into long strings...
 - ``<...>``
  > issues: 
